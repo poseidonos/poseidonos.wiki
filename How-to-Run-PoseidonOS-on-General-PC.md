@@ -7,10 +7,10 @@ So we're gonna to provide a script that can make setup virtual server on your ge
 ## Environments
 In this lists, the following environments are checked:
 
-|  |  Set 1  |  Set 2  |
-| ------ | ------- | ------- |
-| CPU  | M1 Pro | Intel i7-9700 |
-| OS  | MacOS 12.5 | Windows 11 + WSL Ubuntu |
+|  |  Set 1  |  Set 2  | Set 3 |
+| ------ | ------- | ------- | ------- |
+| CPU  | M1 Pro | Intel i7-9700 | AMD 5600x |
+| OS  | MacOS 12.5 | Windows 11 + WSL Ubuntu | Windows 11 + WSL Ubuntu |
 
 ## Requirements
 - qemu
