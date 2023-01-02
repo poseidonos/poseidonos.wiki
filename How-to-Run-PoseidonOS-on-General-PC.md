@@ -13,14 +13,14 @@ In this lists, the following environments are checked:
 | OS  | MacOS 12.5 | Windows 11 + WSL Ubuntu | Windows 11 + WSL Ubuntu |
 
 ## Requirements
-- qemu
+- QEMU
 - enabled virtualization (KVM)
-- [vde_vmnet](#how-to-install-vde_vmnet-only-for-mac) >= v0.6.0: Only for Mac. 
+- [vde_vmnet](#how-to-install-vde_vmnet-only-for-mac) >= v0.6.0: This is a framework to use a virtual network accessible by a host on Apple Silicon Mac.
 - 14GB DRAM is required minimum size for PoseidonOS.
 - 128GB + 5 * 20GB stoage is required minimum space for virtual OS disk and virtual nvme devices. But you can configurate these sizes.
 
 ## How to Run QEMU?
-Run QEMU script we provide
+Run [QEMU script](https://github.com/poseidonos/poseidonos/tree/main/tool/qemu) we provide
 ```bash
 cd tool/qemu
 ./run_qemu.py -i 1 -q -m -d
