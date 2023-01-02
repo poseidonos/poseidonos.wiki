@@ -14,5 +14,3 @@ POS releases are done in github. See [Release Notes](https://github.com/poseidon
 ## Blog
 Check out our blog at [poseidonos.io](https://poseidonos.io)
 
-
-To be filled...
