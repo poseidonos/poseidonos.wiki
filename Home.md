@@ -1,4 +1,4 @@
-<img src="images/pos_logo.png" height="200">
+<img src="images/pos_logo.png" height="50">
 
 Welcome to the PoseidonOS Wiki!
 
