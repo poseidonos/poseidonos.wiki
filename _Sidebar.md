@@ -1,5 +1,5 @@
-* [Home] (https://github.com/poseidonos/poseidonos/wiki)
-* [What is Poseidon OS (POS)?] (https://github.com/poseidonos/poseidonos/wiki/What-is-Poseidon-OS-(POS)%3F)
+* [Home](https://github.com/poseidonos/poseidonos/wiki)
+* [What is Poseidon OS (POS)?](https://github.com/poseidonos/poseidonos/wiki/What-is-Poseidon-OS-(POS)%3F)
 * [How to Run PoseidonOS on General PC](https://github.com/poseidonos/poseidonos/wiki/How-to-Run-PoseidonOS-on-General-PC)
 ### Release Notes
 * [v0.10.6](https://github.com/poseidonos/poseidonos/wiki/v0.10.6-Release-Notes)
