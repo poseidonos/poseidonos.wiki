@@ -11,5 +11,8 @@ Also check [README.md](https://github.com/poseidonos/poseidonos/blob/main/README
 ## Releases
 POS releases are done in github. See [Release Notes](https://github.com/poseidonos/poseidonos/wiki/v0.10.6-Release-Notes).
 
+## Blog
+Check out our blog at [poseidonos.io](https://poseidonos.io)
+
 
 To be filled...
