@@ -36,7 +36,8 @@ cd tool/qemu
 - `-d`: (Optional) Enable the option to create the virtual nvme block device
 
 ## Result
-![](images/qemu_result_1.png)
+<img src="images/qemu_result_1.png" height="300">
+
 ![](images/qemu_result_2.png)
 
 ## How to Install vde_vmnet (only for Mac)
