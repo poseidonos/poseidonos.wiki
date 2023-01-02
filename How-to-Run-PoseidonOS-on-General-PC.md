@@ -18,8 +18,8 @@ In this lists, the following environments are checked:
 - 14GB DRAM is required minimum size for PoseidonOS.
 - 128GB + 5 * 20GB stoage is required minimum space for virtual OS disk and virtual nvme devices. But you can configurate these sizes.
 
-## How to Run Script?
-Run QEMU script
+## How to Run QEMU?
+Run QEMU script we provide
 ```bash
 cd tool/qemu
 ./run_qemu.py -i 1 -q -m -d
@@ -28,9 +28,9 @@ cd tool/qemu
 ## Usage Notes
 - `-i`: (Mandatory) Set the index of virtual machine
 
-- `-q`: (Optional) Enable the option to install QEMU on this system
+- `-q`: (Optional) Enable the option to install QEMU on your system
 
-- `-m`: (Optional) Enable the option to create the ubuntu virtual server using QEMU
+- `-m`: (Optional) Enable the option to create and install the virtual ubuntu server using QEMU
 
 - `-d`: (Optional) Enable the option to create the virtual nvme block device
 
