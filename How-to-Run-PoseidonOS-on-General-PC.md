@@ -16,7 +16,7 @@ In this lists, the following environments are checked:
 - QEMU 7.1.0 (We checked only this version)
  - enabled virtualization (KVM)
  - [Ubuntu 18.04 iso](https://releases.ubuntu.com/18.04/ubuntu-18.04.6-live-server-amd64.iso)
- - [vde_vmnet](https://github.com/lima-vm/vde_vmnet) >= v0.6.0: This is a framework to use a virtual network accessible by a host on Apple Silicon Mac.
+ - [vde_vmnet](#how-to-install-vde_vmnet-only-for-mac) >= v0.6.0: This is a framework to use a virtual network accessible by a host on Apple Silicon Mac.
  - [edk2-ovmf](https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/35/Everything/x86_64/os/Packages/e/edk2-ovmf-20210527gite1999b264f1f-2.fc35.noarch.rpm): OVMF(Open Virtual Machine Firmware) is required to enable UEFI support for
  Intel MacOS.
 - 14GB DRAM is required minimum size for PoseidonOS.
