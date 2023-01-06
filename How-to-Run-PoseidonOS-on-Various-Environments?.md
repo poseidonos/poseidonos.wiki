@@ -1,11 +1,17 @@
-PoseidonOS has some server requirements to run (several NVMe devices, NUMA etc.,). It is not easy to setup the environment in a general PC. 
+PoseidonOS has a few requirements to be able to function properly, 
+such as the minimum number of NVMe devices and the NUMA affinity setting, 
+which used to make it hard to run in certain user environments. 
 
-QEMU/KVM offers powerful emulating features, including the ability to create many kinds of NVMe block device for your VMs. These can also provide a Non-Uniform Memory Access (NUMA) environment. However, a common problem with QEMU/KVM is how it deals with various options.
+QEMU/KVM offers powerful emulating features, 
+including the ability to create many kinds of NVMe block device for your VMs. 
+These can also provide Non-Uniform Memory Access (NUMA) environment. 
+However, a common problem with QEMU/KVM is in the complexity of dealing with various options.
 
-So we're gonna to provide a script that can make setup virtual server on your general PC easily.
+So, we are going to provide a script that 
+helps to easily set up a virtual server for PoseidonOS to run on various environments.
 
 ## Environments
-In this lists, the following environments are checked:
+We have confirmed that the script works for the environments in the following list:
 
 |  |  Set 1  |  Set 2  | Set 3 |
 | ------ | ------- | ------- | ------- |
