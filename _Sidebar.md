@@ -1,6 +1,6 @@
 * **[[Home]]**
 * **[[What is Poseidon OS (POS)?]]**
-* **[[How to Run PoseidonOS on General PC]]**
+* **[[How to Run PoseidonOS on Various Environments?]]**
 * **Release Notes**
   * [[v0.10.6 | v0.10.6 Release Notes]]
   * [[v0.10.5 | v0.10.5 Release Notes]]
