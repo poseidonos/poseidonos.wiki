@@ -1,4 +1,4 @@
-# Items to do after running QEMU script Successfully.
+# Items to do after running QEMU successfully.
 
 ## In order to run PoseidonOS successfully, you should check following items.
 
