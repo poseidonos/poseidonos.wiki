@@ -4,8 +4,8 @@
 
 ### 1. Kernel version of Linux running in QEMU.
 Maybe default kernel version is 4.15 in ubuntu-18.04
-But, the target kernel version of PoseidonOS is 5.3.0-24-generic.
-So, you should upgrade kernel version to 5.3.0-24.generic 
+But, the target kernel version of PoseidonOS is 5.3.0-23-generic.
+So, you should upgrade kernel version to 5.3.0-23.generic 
 
 `` $ sudo apt-get install linux-image-5.3.0-23-generic ``
  
