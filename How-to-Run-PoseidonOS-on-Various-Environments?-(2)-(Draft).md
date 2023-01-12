@@ -23,7 +23,7 @@ linux-image-5.3.0-23-generic
 
 ### 2. Follow the installation guide of PoseidonOS. 
 
-Follow the installation guide of PoseidonOS in README.md. (https://github.com/poseidonos/poseidonos)
+Follow the installation guide of PoseidonOS in [README.md](https://github.com/poseidonos/poseidonos/blob/main/README.md)
 
 
 ***
