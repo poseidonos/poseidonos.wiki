@@ -2,7 +2,7 @@
 
 ## In order to run PoseidonOS successfully, you should check following items.
 
-### 1. Kernel version of Linux running in QEMU
+### 1. Kernel version of Linux running in QEMU.
 Maybe default kernel version is 4.15 in ubuntu-18.04
 But, the target kernel version of PoseidonOS is 5.3.0-24-generic.
 So, you should upgrade kernel version to 5.3.0-24.generic 
@@ -21,21 +21,21 @@ linux-image-5.3.0-23-generic
 ***
 
 
-### 2. Follow README.md in PoseidonOS (https://github.com/poseidonos/poseidonos)
+### 2. Follow the installation guide of PoseidonOS. 
 
-Follow the installation guide of PoseidonOS in README.md.
+Follow the installation guide of PoseidonOS in README.md. (https://github.com/poseidonos/poseidonos)
 
 
 ***
 
 
-### 3. Check configuration of PoseidonOS (config/pos.conf , /etc/pos/pos.conf)
+### 3. Check configuration of PoseidonOS.
 
 After successful installation of PoseidonOS, you should check configuration of PoseidonOS.
 The default number of core in QEMU virtual machine is 8.
 But, Current default configuration file assume 12 cores  ( This inconsistency will be fixed soon )
 
-You have to change affinity_manager settings in pos.conf file.
+You have to change affinity_manager settings in pos.conf file (config/pos.conf , /etc/pos/pos.conf)
 
 Default pos.conf has
 
